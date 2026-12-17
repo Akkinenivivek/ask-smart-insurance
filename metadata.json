@@ -1,0 +1,6 @@
+{
+  "name": "A.S.K's smart insurance",
+  "description": "Comprehensive insurance portal for LIC, Kotak Life, and Star Health policies with official brochures, return calculators, and expert assistance at 9394849674.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
