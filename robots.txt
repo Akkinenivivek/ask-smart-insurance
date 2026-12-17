@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://asksmartlicinsurance.in/sitemap.xml
+Sitemap: https://ask-smart-insurance.vercel.app/sitemap.xml
